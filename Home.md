@@ -20,7 +20,7 @@ We create this project for 0-install xud environment which means:
 * setup.sh: A simple wrapper for main.sh which provides upgrading and network choosing features
 * init.sh: The `--init-file` for the xudctl bash shell which setting up a bunch of aliases
 * status.sh: The `status` command in xudctl shell which provide useful xud-docker components' statuses
-* xud-<network> folder: Place each network's docker-compose file
+* xud-&lt;network&gt; folder: Place each network's docker-compose file
 * images folder: Place all images' Dockerfiles
 * tools folder: Development utilities
 * tests folder: Xud-docker test cases
