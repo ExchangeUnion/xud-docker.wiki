@@ -15,7 +15,7 @@ We create this project for 0-install xud environment which means:
 * [Shellcheck: A shell scripts static anaylsis tool](https://www.shellcheck.net/)
 
 ### Project Structure
-* xud.sh: The user need to download this file to start using xud-docker
+* xud.sh: Users need to download this file to start using xud-docker
 * main.sh: The core script with command line options which checks the xud-docker environment and launch the xudctl bash shell
 * setup.sh: A simple wrapper for main.sh which provides upgrading and network choosing features
 * init.sh: The `--init-file` for the xudctl bash shell which setting up a bunch of aliases
