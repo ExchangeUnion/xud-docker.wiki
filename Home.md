@@ -1,8 +1,8 @@
 Welcome to the xud-docker wiki!
 
 ### Dependencies
-* Bash(>=3.2)
-* Docker(include docker-compose)
+* Bash (>=3.2)
+* Docker (include docker-compose)
 * [POSIX Utilities](http://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html)
 
 ### Bash programming guidelines
