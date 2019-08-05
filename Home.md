@@ -25,3 +25,19 @@ We create this project for 0-install xud environment which means:
 * tools folder: Development utilities
 * tests folder: Xud-docker test cases
 * supports folder: Additional images building supports
+
+### Build your image
+
+```
+tools/build xud
+```
+
+See `images` folder to get available image names
+
+### Test your image
+
+```
+tools/test simnet
+tools/test testnet
+```
+
