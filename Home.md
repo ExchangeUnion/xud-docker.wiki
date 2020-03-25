@@ -7,7 +7,7 @@ We create this project for 0-install xud environment which means:
 
 ### Dependencies
 * Bash (>=3.2)
-* Docker (include docker-compose)
+* Docker
 * [POSIX Utilities](http://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html)
 
 ### Bash Programming Guidelines
@@ -16,28 +16,12 @@ We create this project for 0-install xud environment which means:
 
 ### Project Structure
 * xud.sh: Users need to download this file to start using xud-docker
-* main.sh: The core script with command line options which checks the xud-docker environment and launch the xudctl bash shell
 * setup.sh: A simple wrapper for main.sh which provides upgrading and network choosing features
-* init.sh: The `--init-file` for the xudctl bash shell which setup a bunch of aliases
-* status.sh: The `status` command in xudctl shell which provides useful xud-docker components' statuses
-* xud-&lt;network&gt; folder: Place each network's docker-compose file
 * images folder: Place all images' Dockerfiles
 * tools folder: Development utilities
-* tests folder: Xud-docker test cases
-* supports folder: Additional images building supports
 
-### Build your image
+### Auto-build your modified images
 
 ```
-tools/build xud
+tools/build
 ```
-
-See `images` folder to get available image names
-
-### Test your image
-
-```
-tools/test simnet
-tools/test testnet
-```
-
