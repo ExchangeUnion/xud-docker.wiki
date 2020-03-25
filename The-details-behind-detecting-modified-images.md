@@ -6,7 +6,7 @@ If current branch is not master then it will diff with the latest master branch.
 $ git diff --name-only $(git rev-parse master)
 ```
 
-The diff commit will return a list of files. The result will be filtered and aggregated into a list of `ImageBundle` objects which represent some images in `images` folder like `bitcoind/0.19.1`, `utils`, etc.
+The diff command will return a list of files. The result will be filtered and aggregated into a list of `ImageBundle` objects which represent some images in `images` folder like `bitcoind/0.19.1`, `utils`, etc.
 
 
 ### 2. Iterate branch history to get modified images for each commit
