@@ -1,6 +1,6 @@
 ### 1. Diff two branches
 
-If current branch is not master then it will diff with the latest master branch. If current branch is master then is will diff with the commit 205bbf4d430d906875a30e4a47872145ee9d06ee.
+If current branch is not master then it will diff with the latest master branch. If current branch is master then it will diff with the commit 205bbf4d430d906875a30e4a47872145ee9d06ee.
 
 ```
 $ git diff --name-only $(git rev-parse master)
