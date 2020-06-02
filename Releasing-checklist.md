@@ -4,7 +4,7 @@
 2. Create and push manifest list
 ```
 docker manifest create exchangeunion/utils:xx.xx.xx --amend exchangeunion/utils:latest__x86_64 --amend exchangeunion/utils:latest__aarch64
-docker push exchangeunion/utils:xx.xx.xx
+docker manifest push exchangeunion/utils:xx.xx.xx
 ```
 
 ### Update image version
