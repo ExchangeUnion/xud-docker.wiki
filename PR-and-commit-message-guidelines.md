@@ -15,11 +15,18 @@ The scopes are:
 
 * launcher: Inside utils container
 * xudctl: Inside utils container too. A self-crafted bash-like shell written in python.
-* image: Image related stuff
+
+The image related scopes:
+* bitcoind
+* litecoind
+* geth
+* lnd
+* connext
+* xud
 
 Examples:
 
 ```
-feat(image): upgrade xud to 1.0.0-beta.3
+feat(xud): upgrade to 1.0.0-beta.3
 ```
 
